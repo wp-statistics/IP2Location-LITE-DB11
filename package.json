@@ -1,0 +1,25 @@
+{
+  "name": "ip2location-lite-db11",
+  "version": "1.0.0",
+  "description": "IP2Location LITE DB11 (city level) in MMDB format, updated twice a month and served by the jsDelivr CDN.",
+  "main": "index.js",
+  "files": [
+    "ip2location-lite-db11.mmdb.gz",
+    "LICENSE-IP2LOCATION.txt",
+    "README.md"
+  ],
+  "scripts": {
+    "test": ""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wp-statistics/IP2Location-LITE-DB11.git"
+  },
+  "keywords": ["geoip", "ip2location", "mmdb", "city", "ip", "location"],
+  "author": "VeronaLabs",
+  "license": "CC-BY-SA-4.0",
+  "bugs": {
+    "url": "https://github.com/wp-statistics/IP2Location-LITE-DB11/issues"
+  },
+  "homepage": "https://github.com/wp-statistics/IP2Location-LITE-DB11#readme"
+}

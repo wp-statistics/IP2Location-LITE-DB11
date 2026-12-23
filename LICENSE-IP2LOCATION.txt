@@ -1,0 +1,2 @@
+Placeholder. The update job replaces this file with the license file that ships inside the IP2Location LITE ZIP.
+The database is released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
