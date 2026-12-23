@@ -18,7 +18,7 @@ https://cdn.jsdelivr.net/npm/ip2location-lite-db11/ip2location-lite-db11.mmdb.gz
 | Source | [IP2Location LITE](https://lite.ip2location.com) |
 | npm | [ip2location-lite-db11](https://www.npmjs.com/package/ip2location-lite-db11) |
 
-Last updated: never
+Last updated: 2026-12-23
 
 ## Look up an IP
 
