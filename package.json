@@ -1,6 +1,6 @@
 {
   "name": "ip2location-lite-db11",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "IP2Location LITE DB11 (city level) in MMDB format, updated twice a month and served by the jsDelivr CDN.",
   "main": "index.js",
   "files": [
